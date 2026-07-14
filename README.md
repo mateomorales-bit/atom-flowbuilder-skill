@@ -13,19 +13,19 @@ Compatible con **Claude Code**, **Codex**, **OpenCode** y **Google Antigravity**
 **Global** (disponible en todas tus carpetas, para todas las herramientas):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/__OWNER__/__REPO__/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/mateomorales-bit/atom-flowbuilder-skill/main/install.sh | bash
 ```
 
 **Local** (solo en la carpeta/proyecto actual):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/__OWNER__/__REPO__/main/install.sh | bash -s -- --scope local
+curl -fsSL https://raw.githubusercontent.com/mateomorales-bit/atom-flowbuilder-skill/main/install.sh | bash -s -- --scope local
 ```
 
 **Una sola herramienta** (ej. Claude, global):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/__OWNER__/__REPO__/main/install.sh | bash -s -- --tool claude --scope global
+curl -fsSL https://raw.githubusercontent.com/mateomorales-bit/atom-flowbuilder-skill/main/install.sh | bash -s -- --tool claude --scope global
 ```
 
 Reinicia tu herramienta de IA y pídele *"crea un flujo de ATOM FlowBuilder…"* para activarla.
@@ -56,8 +56,8 @@ Reinicia tu herramienta de IA y pídele *"crea un flujo de ATOM FlowBuilder…"*
 ## Instalación manual (git clone)
 
 ```bash
-git clone https://github.com/__OWNER__/__REPO__.git
-cd __REPO__
+git clone https://github.com/mateomorales-bit/atom-flowbuilder-skill.git
+cd atom-flowbuilder-skill
 ./install.sh --scope local          # o --scope global, o --tool claude, etc.
 ```
 
@@ -67,7 +67,7 @@ O copia a mano la carpeta `skill/` dentro del directorio de skills de tu herrami
 ## Desinstalar
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/__OWNER__/__REPO__/main/install.sh | bash -s -- --uninstall
+curl -fsSL https://raw.githubusercontent.com/mateomorales-bit/atom-flowbuilder-skill/main/install.sh | bash -s -- --uninstall
 ```
 
 ---

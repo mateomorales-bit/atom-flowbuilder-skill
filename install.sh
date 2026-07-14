@@ -5,7 +5,7 @@
 # global (tu usuario) o local (una carpeta/proyecto).
 #
 # Uso rápido (una línea, sin clonar):
-#   curl -fsSL https://raw.githubusercontent.com/__OWNER__/__REPO__/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/mateomorales-bit/atom-flowbuilder-skill/main/install.sh | bash
 #
 # Opciones (pásalas tras `bash -s --`):
 #   curl -fsSL .../install.sh | bash -s -- --tool claude --scope global
@@ -19,8 +19,8 @@
 #
 set -euo pipefail
 
-OWNER="__OWNER__"
-REPO="__REPO__"
+OWNER="mateomorales-bit"
+REPO="atom-flowbuilder-skill"
 SKILL_NAME="atom-flowbuilder-skill"
 
 TOOL="all"
