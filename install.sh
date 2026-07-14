@@ -42,7 +42,24 @@ while [ $# -gt 0 ]; do
     --ref)   REF="${2:-}"; shift 2 ;;
     --uninstall) UNINSTALL="yes"; shift ;;
     -h|--help)
-      sed -n '2,26p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+      cat <<'HELP'
+ATOM FlowBuilder Skill — instalador multi-herramienta
+
+Instala para Claude Code, Codex, OpenCode y Antigravity, global o local.
+
+Uso:
+  curl -fsSL https://raw.githubusercontent.com/mateomorales-bit/atom-flowbuilder-skill/main/install.sh | bash
+  curl -fsSL .../install.sh | bash -s -- --tool claude --scope global
+
+Opciones:
+  --tool   claude | codex | opencode | antigravity | all   (default: all)
+  --scope  global | local                                  (default: global)
+  --dir    <ruta>      instala en una carpeta de skills exacta (ignora --tool/--scope)
+  --ref    <rama/tag>  versión a descargar (default: main)
+  --uninstall          elimina la skill de los destinos elegidos
+  -h | --help
+HELP
+      exit 0 ;;
     *) err "Opción desconocida: $1"; exit 1 ;;
   esac
 done
