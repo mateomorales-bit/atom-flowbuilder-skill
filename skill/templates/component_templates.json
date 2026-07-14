@@ -1,0 +1,2138 @@
+{
+ "app.Bot": {
+  "ports": {
+   "items": [
+    {
+     "id": "ff7717d1-19e3-4c5a-b1fc-b2e9ac7de513",
+     "group": "neutral"
+    },
+    {
+     "id": "c0b83792-674a-4eeb-bfad-89bbd6920116",
+     "group": "out"
+    }
+   ]
+  },
+  "wasOpened": false,
+  "z": 6,
+  "attrs": {
+   "data": {
+    "platform": "whatsapp",
+    "passContextToFirstEvaluator": true
+   },
+   "alternativeLabel": {
+    "text": ""
+   },
+   "label": {
+    "text": "Bot #1"
+   }
+  },
+  "type": "app.Bot",
+  "size": {
+   "height": 72,
+   "width": 72
+  },
+  "init": true,
+  "id": "212553c0-622b-402f-bf39-81bbd490be05",
+  "cellId": "ZrdISuqkTRnODNnLVq1g",
+  "version": "1"
+ },
+ "app.Message": {
+  "type": "app.Message",
+  "z": 26,
+  "version": "1",
+  "wasOpened": false,
+  "cellId": "JAttLJj7I2pGkA42UZHd",
+  "id": "32db9b76-951c-42d9-8fde-b8ee79ccd0dc",
+  "attrs": {
+   "description": {
+    "text": "no valido",
+    "replacedText": "no valido",
+    "values": []
+   },
+   "data": {
+    "info": {
+     "isAddressChecked": true,
+     "buttonsCheck": false,
+     "replacedText": "",
+     "buttonsChecked": false,
+     "type": "interactive_text",
+     "isGeolocationChecked": false,
+     "location": {
+      "latitude": null,
+      "address": "",
+      "name": "",
+      "longitude": null
+     },
+     "file": "",
+     "text": "no valido",
+     "platform": "whatsapp",
+     "imgCheck": false
+    }
+   },
+   "label": {
+    "text": "Mensaje #6"
+   },
+   "alternativeLabel": {
+    "text": ""
+   },
+   "selectedOption": {
+    "selected": {
+     "keyword": "interactive_text"
+    }
+   }
+  },
+  "messageChanged": false,
+  "size": {
+   "height": 120.5,
+   "width": 400
+  },
+  "ports": {
+   "items": [
+    {
+     "id": "e982ee6e-2c0c-4e97-8869-77f257cc4c66",
+     "group": "in"
+    },
+    {
+     "group": "out",
+     "id": "9ede64aa-5d9b-4e1b-ac9b-5167185cce12",
+     "args": {
+      "y": 120.5,
+      "x": 190
+     }
+    }
+   ]
+  }
+ },
+ "app.SaveField": {
+  "type": "app.SaveField",
+  "wasOpened": true,
+  "z": 1803,
+  "ports": {
+   "items": [
+    {
+     "group": "in",
+     "id": "d99824fa-89b2-4fad-918d-1fa676272cf2"
+    },
+    {
+     "category": "other",
+     "group": "default",
+     "id": "a396378c-b92e-4260-b2a8-f9d103baa9c4"
+    }
+   ]
+  },
+  "id": "14cfdd6b-df05-44fa-baef-8a46e4e84a12",
+  "attrs": {
+   "data": {
+    "currentVariableName": {
+     "type": "dynamic",
+     "isFlowField": true,
+     "id": "4b4024e7-0bd3-4020-a5ae-19d764ade7c6",
+     "name": "Objeto_RA",
+     "originComponent": "save_field",
+     "keyword": "objeto_ra",
+     "displayModules": []
+    },
+    "value": "2-29664556",
+    "fieldType": "dynamic",
+    "setField": true
+   },
+   "alternativeLabel": {
+    "text": "Objeto_RA"
+   },
+   "label": {
+    "text": "Guardar campo #75"
+   }
+  },
+  "size": {
+   "width": 72,
+   "height": 72
+  },
+  "cellId": "sEI3O5nbztiZPLn3jzoW"
+ },
+ "app.Formatter": {
+  "ports": {
+   "items": [
+    {
+     "id": "7d022911-8677-419a-b115-e0930a6557b2",
+     "group": "in"
+    },
+    {
+     "id": "19bfb974-99b2-4f2b-bf83-2bf8cae41cde",
+     "attrs": {
+      "portBody": {
+       "strokeWidth": 1,
+       "stroke": "rgba(209, 215, 245, 0.6)"
+      }
+     },
+     "category": "formatter",
+     "group": "out"
+    }
+   ]
+  },
+  "cellId": "N8yKszW5MZIf61gJu01w",
+  "id": "17aeda3b-257c-48da-8f62-6aa7cad1305a",
+  "size": {
+   "height": 72,
+   "width": 72
+  },
+  "attrs": {
+   "alternativeLabel": {
+    "text": ""
+   },
+   "label": {
+    "text": "Formatear #3"
+   },
+   "data": {
+    "fieldOption": {
+     "name": "msj_despedida_error",
+     "originComponent": "formatter",
+     "keyword": "msj_despedida_error",
+     "type": "dynamic",
+     "id": "36c1326e-cb6d-4b4a-b220-6135537875be",
+     "category": "flow_field",
+     "displayModules": [],
+     "isFlowField": true
+    },
+    "prompt": {
+     "body": "Crea un mensaje muy corto de despedida y agradecimiento. Imprime solo el mensaje.",
+     "values": []
+    },
+    "fieldType": "dynamic",
+    "contentType": "text"
+   }
+  },
+  "z": 1168,
+  "type": "app.Formatter",
+  "wasOpened": false,
+  "version": "1"
+ },
+ "app.HttpV2": {
+  "size": {
+   "height": 72,
+   "width": 72
+  },
+  "attrs": {
+   "http": {
+    "data": {
+     "url": "{{flow_field.gsheets_bienestar}}",
+     "method": "POST",
+     "responseConditions": [
+      {
+       "id": "success",
+       "isValid": true,
+       "hasRangeError": false,
+       "range": "200-299",
+       "type": "success"
+      },
+      {
+       "type": "failure",
+       "range": "400-599",
+       "hasRangeError": false,
+       "isValid": true,
+       "id": "failure"
+      }
+     ],
+     "body": {
+      "filters": {
+       "CEDULA": "{{client.custom_numero_de_documento}}"
+      },
+      "action": "paso2",
+      "numero_caso": "{{flow_field.ticket_id1}}"
+     },
+     "headers": []
+    },
+    "optionalFields": {
+     "url": {
+      "replaced": "{{flow_field.gsheets_bienestar}}",
+      "content": "",
+      "values": [
+       "gsheets_bienestar"
+      ]
+     },
+     "body": {
+      "values": [],
+      "replaced": "",
+      "content": "{\n  \"action\": \"paso2\",\n  \"numero_caso\": \"{{flow_field.ticket_id1}}\",\n  \"filters\": {\n    \"CEDULA\": \"{{client.custom_numero_de_documento}}\"\n  }\n}"
+     }
+    },
+    "authConfig": {
+     "enabled": false,
+     "type": "NONE"
+    }
+   },
+   "label": {
+    "text": "Petición HTTP #126"
+   },
+   "alternativeLabel": {
+    "text": "Registra_ticket_Gsheet (1)"
+   },
+   "config": {
+    "handleResponse": true,
+    "body": true
+   }
+  },
+  "id": "59a39f65-d8d1-4746-8618-20866073be5a",
+  "ports": {
+   "items": [
+    {
+     "id": "fe0c8bf3-2bac-4a54-a021-e1531941b93d",
+     "group": "in"
+    },
+    {
+     "category": "failure",
+     "args": {
+      "x": 175,
+      "y": 180
+     },
+     "attrs": {
+      "portRemoveButton": {
+       "display": "none"
+      },
+      "centerHalfLinePort": {
+       "stroke": "#52525C",
+       "strokeWidth": 1.25
+      },
+      "portBody": {
+       "stroke": "#D8E1EB",
+       "ry": 14,
+       "rx": 14,
+       "strokeWidth": 1,
+       "fill": "#F4F7FA"
+      },
+      "portLabel": {
+       "x": 0,
+       "fontWeight": 500,
+       "textAnchor": "middle",
+       "text": "Error",
+       "fill": "#52525C"
+      }
+     },
+     "id": "f2dd0d13-4187-4657-adb2-2a03e4522c6c",
+     "group": "default"
+    },
+    {
+     "attrs": {
+      "portRemoveButton": {
+       "display": "none"
+      },
+      "portLabel": {
+       "fill": "#52525C",
+       "text": "Éxito",
+       "fontWeight": 500,
+       "textAnchor": "middle",
+       "x": 0
+      },
+      "portBody": {
+       "stroke": "#D8E1EB",
+       "ry": 14,
+       "fill": "#F4F7FA",
+       "strokeWidth": 1,
+       "rx": 14
+      },
+      "centerHalfLinePort": {
+       "strokeWidth": 1.25,
+       "stroke": "#52525C"
+      }
+     },
+     "id": "c1b95569-a990-4fa5-8c71-834b5d8ea0d4",
+     "group": "default",
+     "category": "success",
+     "args": {
+      "x": -95,
+      "y": 180
+     }
+    }
+   ]
+  },
+  "version": "1",
+  "z": 1740,
+  "wasOpened": false,
+  "type": "app.HttpV2",
+  "cellId": "uxPdehZHTQJ6B8TUoRZ0"
+ },
+ "app.Evaluate": {
+  "z": 1247,
+  "cellId": "stIYaX2AKy2bGgqyPtjA",
+  "attrs": {
+   "alternativeLabel": {
+    "text": ""
+   },
+   "data": {
+    "currentVariableName": "",
+    "restrictMode": false,
+    "id": "",
+    "isChecked": "",
+    "selectedTab": 0,
+    "mode": "keywords",
+    "isVariableChecked": false
+   },
+   "description": {
+    "period": {
+     "time": 30,
+     "variable": null,
+     "label": "minutos"
+    },
+    "finalTime": 30
+   },
+   "label": {
+    "text": "Evaluar respuesta #42"
+   }
+  },
+  "version": "1",
+  "type": "app.Evaluate",
+  "wasOpened": false,
+  "size": {
+   "width": 72,
+   "height": 72
+  },
+  "id": "c78e68a7-78a3-494c-9419-bcb1d9b797e0",
+  "ports": {
+   "items": [
+    {
+     "id": "827e8643-4000-4dc4-881b-7dd3e92fef46",
+     "group": "in"
+    },
+    {
+     "group": "default",
+     "id": "de915ee8-9f92-4f97-8f40-6d57771f1120",
+     "attrs": {
+      "centerHalfLinePort": {
+       "strokeWidth": 1.25,
+       "stroke": "#52525C"
+      },
+      "portBody": {
+       "rx": 14,
+       "ry": 14,
+       "fill": "#FFF4EE",
+       "strokeWidth": 1,
+       "stroke": "#F1D9CC"
+      },
+      "portLabel": {
+       "fill": "#52525C",
+       "text": "Otro",
+       "fontWeight": 500
+      }
+     },
+     "args": {
+      "y": 180,
+      "x": 40
+     },
+     "category": "other"
+    }
+   ]
+  }
+ },
+ "app.Conditional": {
+  "cellId": "iEFL1FCvi86QTx9c2RSE",
+  "attrs": {
+   "data": {
+    "isChecked": ""
+   },
+   "alternativeLabel": {
+    "text": ""
+   },
+   "label": {
+    "text": "Condicional #8"
+   }
+  },
+  "size": {
+   "height": 72,
+   "width": 72
+  },
+  "id": "f631aef6-3151-4c3e-a581-2e0ae2b0c278",
+  "z": 293,
+  "version": "1",
+  "ports": {
+   "items": [
+    {
+     "id": "85b98547-4944-4987-8eec-afce737b07db",
+     "group": "in"
+    },
+    {
+     "attrs": {
+      "portBody": {
+       "stroke": "#F1D9CC",
+       "ry": 14,
+       "rx": 14,
+       "strokeWidth": 1,
+       "fill": "#FFF4EE"
+      },
+      "centerHalfLinePort": {
+       "stroke": "#52525C",
+       "strokeWidth": 1.25
+      },
+      "portLabel": {
+       "text": "Otro",
+       "fill": "#52525C",
+       "fontWeight": 500
+      }
+     },
+     "id": "d16e9117-352d-45ec-8782-1930e54fe181",
+     "group": "default",
+     "category": "other",
+     "args": {
+      "y": 180,
+      "x": 175
+     }
+    },
+    {
+     "group": "out",
+     "args": {
+      "x": -95,
+      "y": 180
+     },
+     "id": "50ae7f70-69d0-490e-9677-3628c5d774d1",
+     "attrs": {
+      "portRemoveButton": {
+       "display": "unset"
+      },
+      "portLabel": {
+       "text": "es igual que Horario 1",
+       "fontWeight": 500,
+       "fill": "#52525C"
+      },
+      "selectedOption": {
+       "title": "",
+       "conditions": [],
+       "httpComponent": null,
+       "currentSchedule": {
+        "available": [
+         {
+          "days": [
+           1,
+           2,
+           3,
+           4,
+           5
+          ],
+          "id": "bD76PNcmUkevcImwlX1D",
+          "final": "05:00 pm",
+          "start": "08:00 am",
+          "time": "",
+          "active": true
+         }
+        ],
+        "disabled": true,
+        "messageActive": false
+       },
+       "text": "es igual que",
+       "category": "equal_to",
+       "showHours": true,
+       "defaultValueTracked": false,
+       "selectedResult": "schedule",
+       "value": "",
+       "valueType": null
+      },
+      "portBody": {
+       "rx": 14,
+       "fill": "#F4F7FA",
+       "strokeWidth": 1,
+       "stroke": "#D8E1EB",
+       "ry": 14
+      },
+      "centerHalfLinePort": {
+       "stroke": "#52525C",
+       "strokeWidth": 1.25
+      }
+     }
+    }
+   ]
+  },
+  "wasOpened": false,
+  "type": "app.Conditional"
+ },
+ "app.Typification": {
+  "size": {
+   "height": 72,
+   "width": 72
+  },
+  "type": "app.Typification",
+  "id": "68b6ba55-6696-49f3-a0d9-eeeb2a209059",
+  "cellId": "BMVQMViFYi7rxnEUyPkG",
+  "version": "1",
+  "ports": {
+   "items": [
+    {
+     "group": "in",
+     "id": "05436af4-824b-40ba-a0fd-c5511816b7bb"
+    },
+    {
+     "group": "neutral",
+     "id": "24f98c20-48ca-4b89-a32e-a14c51ce7263"
+    }
+   ]
+  },
+  "wasOpened": false,
+  "z": 473,
+  "attrs": {
+   "selected": {
+    "id": "YuCoI8Cl5rjNDtmVokET",
+    "isEnd": true,
+    "typification": {
+     "group": "Fin autogestión",
+     "description": "Spam"
+    }
+   },
+   "label": {
+    "text": "Tipificación #13"
+   },
+   "alternativeLabel": {
+    "text": ""
+   }
+  }
+ },
+ "app.FlowchartEnd": {
+  "ports": {
+   "items": [
+    {
+     "id": "0d4fb00a-9a7b-4141-9846-978c2acb8fc1",
+     "group": "in"
+    }
+   ]
+  },
+  "id": "293db54a-f16e-41ec-adb4-1c0799e42972",
+  "wasOpened": false,
+  "size": {
+   "height": 48,
+   "width": 48
+  },
+  "type": "app.FlowchartEnd",
+  "version": "1",
+  "attrs": {
+   "label": {
+    "text": "Fin de flujo #1"
+   }
+  },
+  "cellId": "qKjc7Be2h7kFSL6cnvPV",
+  "z": 21
+ },
+ "app.Smarton": {
+  "id": "90c62dd4-a469-4d7d-a25b-4dc7afb71707",
+  "cellId": "3dVtBQAYtXeN3zIs4Vm2",
+  "ports": {
+   "items": [
+    {
+     "id": "20addcd4-ca2e-4539-a91a-19074d1a0ecb",
+     "group": "in"
+    },
+    {
+     "id": "3679fdb7-eb9b-4d46-a047-01a067c3ac3f",
+     "category": "success",
+     "attrs": {
+      "portRemoveButton": {
+       "display": "none"
+      },
+      "centerHalfLinePort": {
+       "stroke": "#52525C",
+       "strokeWidth": 1.25
+      },
+      "portLabel": {
+       "textAnchor": "middle",
+       "fontWeight": 500,
+       "fill": "#52525C",
+       "text": "Guardado exitoso",
+       "x": 0
+      },
+      "portBody": {
+       "strokeWidth": 1,
+       "fill": "#F4F7FA",
+       "ry": 14,
+       "rx": 14,
+       "stroke": "#D8E1EB"
+      }
+     },
+     "args": {
+      "y": 180,
+      "x": -230
+     },
+     "group": "default"
+    },
+    {
+     "group": "default",
+     "category": "failure",
+     "id": "95736906-17b3-4f29-9782-725c6f4cdb0e",
+     "attrs": {
+      "portBody": {
+       "strokeWidth": 1,
+       "rx": 14,
+       "ry": 14,
+       "stroke": "#D8E1EB",
+       "fill": "#F4F7FA"
+      },
+      "portLabel": {
+       "textAnchor": "middle",
+       "fontWeight": 500,
+       "text": "Error de contexto",
+       "x": 0,
+       "fill": "#52525C"
+      },
+      "centerHalfLinePort": {
+       "stroke": "#52525C",
+       "strokeWidth": 1.25
+      },
+      "portRemoveButton": {
+       "display": "none"
+      }
+     },
+     "args": {
+      "x": 40,
+      "y": 180
+     }
+    },
+    {
+     "attrs": {
+      "portRemoveButton": {
+       "display": "none"
+      },
+      "data": {
+       "finalTime": 60,
+       "period": {
+        "time": 1,
+        "label": "horas"
+       }
+      },
+      "centerHalfLinePort": {
+       "stroke": "#52525C",
+       "strokeWidth": 1.25
+      },
+      "portBody": {
+       "fill": "#EFF5FF",
+       "stroke": "#D2DFF3",
+       "ry": 14,
+       "rx": 14,
+       "strokeWidth": 1
+      },
+      "portLabel": {
+       "textAnchor": "middle",
+       "fontWeight": 500,
+       "text": "Sin Respuesta 1 horas",
+       "x": 0,
+       "fill": "#52525C"
+      }
+     },
+     "category": "no_answer",
+     "id": "6e9421fb-7cf1-4e24-81ef-5fff54dd071a",
+     "args": {
+      "y": 180,
+      "x": 310
+     },
+     "group": "default"
+    }
+   ]
+  },
+  "version": "1",
+  "wasOpened": false,
+  "type": "app.Smarton",
+  "z": 30,
+  "attrs": {
+   "buttons": {
+    "current": []
+   },
+   "data": {
+    "type": "saveFields",
+    "saveFieldsModeCfg": {
+     "validatePreviouslyStoredFields": false
+    },
+    "commonCfg": {
+     "interactiveMessages": [
+      {
+       "instructions": "",
+       "enabled": false,
+       "type": "textQuickReplies"
+      }
+     ],
+     "fieldOptions": [
+      {
+       "optionalField": {
+        "required": false,
+        "updatedAt": {
+         "_nanoseconds": 423000000,
+         "_seconds": 1775538999
+        },
+        "name": "Ingresos Mensuales",
+        "isSystem": false,
+        "keyword": "custom_ingresos_mensuales",
+        "length": 15,
+        "id": "xk0l7DFXlFOrBFUsfkY8",
+        "createdAt": {
+         "_seconds": 1775538999,
+         "_nanoseconds": 423000000
+        },
+        "active": true,
+        "description": "Ingresos mensuales aproximados del usuario (para perfilamiento y pre-aprobación).",
+        "type": "Numero",
+        "category": "predefined_field"
+       },
+       "id": "a85f1efd-f03f-4488-9934-e28e515fd3e8",
+       "required": true
+      }
+     ],
+     "stages": [],
+     "retries": 3,
+     "responseConfig": {
+      "tone": null,
+      "structure": null,
+      "cta": null,
+      "farewellEnabled": false
+     }
+    }
+   },
+   "alternativeLabel": {
+    "text": ""
+   },
+   "label": {
+    "text": "Pedir Ingresos Mensuales"
+   }
+  },
+  "size": {
+   "height": 72,
+   "width": 72
+  }
+ },
+ "app.Stage": {
+  "version": "1",
+  "cellId": "e2aqn63ioz8vBriU69tn",
+  "id": "bbad4056-aa35-4fb5-8d53-36c4600e0359",
+  "size": {
+   "width": 72,
+   "height": 72
+  },
+  "type": "app.Stage",
+  "attrs": {
+   "label": {
+    "text": "Etapa del Cliente #8"
+   },
+   "alternativeLabel": {
+    "text": ""
+   },
+   "data": {
+    "stage": {
+     "name": "Servicio",
+     "keyword": "Servicio",
+     "createdAt": {
+      "type": "firestore/timestamp/1.0",
+      "seconds": 1780942707,
+      "nanoseconds": 256000000
+     },
+     "active": true,
+     "id": "FHCzr18mwRmiruqPiMfZ",
+     "updatedAt": {
+      "type": "firestore/timestamp/1.0",
+      "seconds": 1780942707,
+      "nanoseconds": 256000000
+     }
+    },
+    "type": {
+     "id": "SERVICE",
+     "name": "Etapa del Servicio"
+    }
+   }
+  },
+  "ports": {
+   "items": [
+    {
+     "id": "56ecc1fc-686d-4b24-83cf-039cca6f3dd7",
+     "group": "in"
+    },
+    {
+     "id": "f20de65c-8945-44bf-945f-678713d7b8a8",
+     "group": "out"
+    }
+   ]
+  },
+  "wasOpened": false,
+  "z": 897
+ },
+ "app.Calls": {
+  "id": "afc91f07-f214-4709-8f17-2bebae1495c1",
+  "cellId": "K43HvZ83zZlDaR2TdxCf",
+  "version": "1",
+  "z": 10,
+  "type": "app.Calls",
+  "wasOpened": false,
+  "ports": {
+   "items": [
+    {
+     "id": "b00ad94c-08fe-4ffb-b543-959d57f3a2f5",
+     "group": "in"
+    },
+    {
+     "args": {
+      "y": 190,
+      "x": 310
+     },
+     "category": "other",
+     "id": "9a8e1afc-aa7e-4af4-80f8-b979758052a3",
+     "attrs": {
+      "portLabel": {
+       "fontWeight": 500,
+       "fill": "#52525C",
+       "text": "Fallida"
+      },
+      "centerHalfLinePort": {
+       "stroke": "#52525C",
+       "strokeWidth": 1.25
+      },
+      "portBody": {
+       "ry": 14,
+       "rx": 14,
+       "fill": "#FFF4EE",
+       "stroke": "#F1D9CC",
+       "strokeWidth": 1
+      }
+     },
+     "group": "default"
+    },
+    {
+     "id": "8b912d43-58a6-4293-ad9f-9ddc771df761",
+     "category": "failure",
+     "args": {
+      "y": 190,
+      "x": 40
+     },
+     "group": "default",
+     "attrs": {
+      "centerHalfLinePort": {
+       "stroke": "#52525C",
+       "strokeWidth": 1.25
+      },
+      "portBody": {
+       "ry": 14,
+       "rx": 14,
+       "fill": "#F4F7FA",
+       "stroke": "#D8E1EB",
+       "strokeWidth": 1
+      },
+      "portLabel": {
+       "fontWeight": 500,
+       "text": "Perdida",
+       "fill": "#52525C"
+      }
+     }
+    },
+    {
+     "id": "d3ce1c13-225c-4600-8dbc-ef6c9feda27c",
+     "category": "success",
+     "args": {
+      "y": 190,
+      "x": -230
+     },
+     "group": "default",
+     "attrs": {
+      "portLabel": {
+       "fontWeight": 500,
+       "fill": "#52525C",
+       "text": "Atendida"
+      },
+      "portBody": {
+       "stroke": "#D8E1EB",
+       "strokeWidth": 1,
+       "ry": 14,
+       "rx": 14,
+       "fill": "#F4F7FA"
+      },
+      "centerHalfLinePort": {
+       "stroke": "#52525C",
+       "strokeWidth": 1.25
+      }
+     }
+    }
+   ]
+  },
+  "size": {
+   "height": 72,
+   "width": 72
+  },
+  "attrs": {
+   "alternativeLabel": {
+    "text": ""
+   },
+   "label": {
+    "text": "Llamada #1"
+   },
+   "data": {
+    "callType": "whatsapp",
+    "callNumber": null
+   }
+  }
+ },
+ "app.Tag": {
+  "version": "1",
+  "type": "app.Tag",
+  "attrs": {
+   "alternativeLabel": {
+    "text": ""
+   },
+   "data": {
+    "tag": {
+     "checked": false,
+     "createdAt": {
+      "nanoseconds": 449000000,
+      "seconds": 1752368129
+     },
+     "name": "Conge tarjeta",
+     "id": "UCKJqCHGhYHAF0UEEIdL"
+    }
+   },
+   "label": {
+    "text": "Etiqueta #85"
+   },
+   "description": {
+    "text": "Conge tarjeta"
+   }
+  },
+  "cellId": "JYgGl0VRUHwgZDc4izOG",
+  "z": 1194,
+  "id": "471be9d4-6db3-422a-8f9e-398237efe84f",
+  "ports": {
+   "items": [
+    {
+     "id": "52409ec3-fc1a-44c3-b02c-cc8d31957430",
+     "group": "in"
+    },
+    {
+     "group": "out",
+     "attrs": {
+      "portRemoveButton": {
+       "refHeight": "260%",
+       "refWidth": "400%",
+       "refX": "-230%"
+      }
+     },
+     "id": "03d6beab-29ea-41c5-ac8f-899fcfb091ff",
+     "category": "tag"
+    }
+   ]
+  },
+  "wasOpened": false,
+  "size": {
+   "height": 72,
+   "width": 72
+  }
+ },
+ "app.ClientRecognition": {
+  "id": "6363a248-3f4e-42b8-85c2-58eec41a01e4",
+  "cellId": "bT2xRO7vfQhjbYKkLFm2",
+  "ports": {
+   "items": [
+    {
+     "id": "74dd8a08-35ff-467d-ba09-1f79e1c8a97c",
+     "group": "in"
+    },
+    {
+     "group": "default",
+     "args": {
+      "y": 190,
+      "x": 175
+     },
+     "attrs": {
+      "portLabel": {
+       "fontWeight": 500,
+       "text": "No",
+       "fill": "#52525C"
+      },
+      "portBody": {
+       "strokeWidth": 1,
+       "fill": "#F4F7FA",
+       "stroke": "#D8E1EB",
+       "rx": 14,
+       "ry": 14
+      },
+      "centerHalfLinePort": {
+       "stroke": "#52525C",
+       "strokeWidth": 1.25
+      }
+     },
+     "category": "failure",
+     "id": "7715e6d3-73c2-4338-a27d-ee7483fa8be2"
+    },
+    {
+     "group": "default",
+     "category": "success",
+     "id": "fe6469f0-8d49-428b-8e33-0e5e5ef6facb",
+     "attrs": {
+      "portLabel": {
+       "text": "Sí",
+       "fontWeight": 500,
+       "fill": "#52525C"
+      },
+      "portBody": {
+       "strokeWidth": 1,
+       "stroke": "#D8E1EB",
+       "ry": 14,
+       "rx": 14,
+       "fill": "#F4F7FA"
+      },
+      "centerHalfLinePort": {
+       "strokeWidth": 1.25,
+       "stroke": "#52525C"
+      }
+     },
+     "args": {
+      "y": 190,
+      "x": -95
+     }
+    }
+   ]
+  },
+  "version": "1",
+  "type": "app.ClientRecognition",
+  "z": 1412,
+  "attrs": {
+   "data": {
+    "clientRecognitionFields": [
+     {
+      "optionalField": {
+       "reservedNames": [
+        "email",
+        "correo",
+        "e-mail",
+        "mail",
+        "correoelectronico",
+        "correo electronico",
+        "email address",
+        "adresse Courriel",
+        "endereco email",
+        "direccionCorreo"
+       ],
+       "isSystem": true,
+       "id": "fGVGbDhJZxyPea5hH1q2_sys",
+       "description": "Extraer el correo electrónico con formato completo usuario@dominio.TLD, siendo obligatorio el uso de un TLD válido. Se deben aceptar tanto dominios públicos (como Gmail, Outlook o Yahoo) como dominios corporativos o personalizados. El correo no debe contener espacios ni caracteres inválidos y debe incluir una extensión TLD estándar, como .com, .net, .org, .io, .co, .mx, .es, entre otras. Solo debe rechazarse si el formato está incompleto o mal formado (por ejemplo, si falta el símbolo @, hay un doble @, falta el TLD o contiene espacios).",
+       "active": true,
+       "sameAs": null,
+       "category": "variable",
+       "keywordPath": "email",
+       "position": 4,
+       "name": "Correo",
+       "isProcessed": true,
+       "required": true,
+       "requiredResources": [
+        "client"
+       ],
+       "length": 255,
+       "keyword": "email",
+       "readOnly": false,
+       "type": "Texto"
+      },
+      "id": "f1ffcb90-2cc5-41d0-9f6d-7ffa40b2eaa7"
+     }
+    ]
+   },
+   "label": {
+    "text": "Reconocimiento #3"
+   },
+   "alternativeLabel": {
+    "text": "CTW_RDC_ABANDONO"
+   }
+  },
+  "wasOpened": false,
+  "size": {
+   "height": 72,
+   "width": 72
+  }
+ },
+ "app.HubspotCreateContact": {
+  "attrs": {
+   "label": {
+    "text": "Crear Contacto #1"
+   },
+   "alternativeLabel": {
+    "text": ""
+   },
+   "data": {
+    "mappings": []
+   }
+  },
+  "wasOpened": false,
+  "ports": {
+   "items": [
+    {
+     "id": "2a7e19e3-6803-43f7-bfb8-a2ac545b6938",
+     "group": "in"
+    },
+    {
+     "id": "4a28546a-2c3a-40c4-8feb-bc2592b9fa98",
+     "group": "out"
+    }
+   ]
+  },
+  "z": 908,
+  "version": "1",
+  "cellId": "C5vsDucTtq4DmUmAgvL1",
+  "id": "bae5afc0-95da-4541-952f-ff2310d34463",
+  "size": {
+   "height": 72,
+   "width": 72
+  },
+  "type": "app.HubspotCreateContact"
+ },
+ "app.HubspotClientRecognition": {
+  "z": 907,
+  "wasOpened": false,
+  "ports": {
+   "items": [
+    {
+     "id": "2ed74013-a250-4d1f-b0ff-96e790704fa2",
+     "group": "in"
+    },
+    {
+     "id": "57a9a5b5-5e68-4e50-ac1b-7a92efb6123d",
+     "group": "default",
+     "args": {
+      "y": 190,
+      "x": 175
+     },
+     "category": "failure",
+     "attrs": {
+      "centerHalfLinePort": {
+       "stroke": "#52525C",
+       "strokeWidth": 1.25
+      },
+      "portBody": {
+       "strokeWidth": 1,
+       "rx": 14,
+       "stroke": "#D8E1EB",
+       "fill": "#F4F7FA",
+       "ry": 14
+      },
+      "portLabel": {
+       "fill": "#52525C",
+       "text": "No",
+       "fontWeight": 500
+      }
+     }
+    },
+    {
+     "args": {
+      "y": 190,
+      "x": -95
+     },
+     "category": "success",
+     "attrs": {
+      "centerHalfLinePort": {
+       "strokeWidth": 1.25,
+       "stroke": "#52525C"
+      },
+      "portBody": {
+       "ry": 14,
+       "fill": "#F4F7FA",
+       "stroke": "#D8E1EB",
+       "rx": 14,
+       "strokeWidth": 1
+      },
+      "portLabel": {
+       "fontWeight": 500,
+       "fill": "#52525C",
+       "text": "Sí"
+      }
+     },
+     "id": "84cb2d33-51f4-4b2f-9d72-01165bc5a223",
+     "group": "default"
+    }
+   ]
+  },
+  "attrs": {
+   "label": {
+    "text": "Contacto Existente #1"
+   }
+  },
+  "type": "app.HubspotClientRecognition",
+  "size": {
+   "width": 72,
+   "height": 72
+  },
+  "id": "c0961aa1-4ea8-41b9-bd6c-cf3b770d2f67",
+  "cellId": "uta6Ih68EoN3wtXdhBxl",
+  "version": "1"
+ },
+ "app.Location": {
+  "wasOpened": false,
+  "ports": {
+   "items": [
+    {
+     "id": "797d1ab2-1008-4932-8954-e0badf80f275",
+     "group": "in"
+    },
+    {
+     "attrs": {
+      "centerHalfLinePort": {
+       "stroke": "#52525C",
+       "strokeWidth": 1.25
+      },
+      "portBody": {
+       "ry": 14,
+       "rx": 14,
+       "stroke": "#D8E1EB",
+       "fill": "#F4F7FA",
+       "strokeWidth": 1
+      },
+      "portLabel": {
+       "fontWeight": 500,
+       "fill": "#52525C",
+       "text": "No recibida"
+      }
+     },
+     "category": "failure",
+     "args": {
+      "y": 180,
+      "x": 40
+     },
+     "group": "default",
+     "id": "e1f541ea-1324-4a60-83fc-2f78cdd635f4"
+    },
+    {
+     "id": "19455a7e-fdd8-496a-a60b-5c10adf4fb55",
+     "group": "default",
+     "category": "success",
+     "attrs": {
+      "portLabel": {
+       "fontWeight": 500,
+       "fill": "#52525C",
+       "text": "Recibida"
+      },
+      "portBody": {
+       "strokeWidth": 1,
+       "ry": 14,
+       "rx": 14,
+       "stroke": "#D8E1EB",
+       "fill": "#F4F7FA"
+      },
+      "centerHalfLinePort": {
+       "strokeWidth": 1.25,
+       "stroke": "#52525C"
+      }
+     },
+     "args": {
+      "x": -230,
+      "y": 180
+     }
+    },
+    {
+     "id": "c9f020af-784c-4341-805a-db6b3538c81f",
+     "group": "default",
+     "args": {
+      "y": 180,
+      "x": 310
+     },
+     "attrs": {
+      "centerHalfLinePort": {
+       "stroke": "#52525C",
+       "strokeWidth": 1.25
+      },
+      "period": {
+       "time": 15
+      },
+      "portBody": {
+       "strokeWidth": 1,
+       "ry": 14,
+       "rx": 14,
+       "stroke": "#D2DFF3",
+       "fill": "#EFF5FF"
+      },
+      "portLabel": {
+       "fontWeight": 500,
+       "x": 0,
+       "textAnchor": "middle",
+       "fill": "#52525C",
+       "text": "Sin respuesta 15 minutos"
+      },
+      "portRemoveButton": {
+       "display": "none"
+      }
+     },
+     "category": "no_answer"
+    }
+   ]
+  },
+  "z": 504,
+  "attrs": {
+   "label": {
+    "text": "Ubicación #1"
+   },
+   "data": {
+    "save": {
+     "longitudeType": "predefinedField",
+     "longitude": {
+      "securityConfig": {
+       "active": false
+      },
+      "name": "Longitud",
+      "active": true,
+      "id": "w424VaOuPZwqZQuCDJ2U",
+      "keyword": "custom_longitud",
+      "description": "Guarda la longitud de la ubicación del usuario",
+      "required": false,
+      "type": "Texto",
+      "createdAt": {
+       "_nanoseconds": 979000000,
+       "_seconds": 1754699719
+      },
+      "length": 500,
+      "isSystem": false,
+      "category": "predefined_field",
+      "syncWithHubSpot": false,
+      "updatedAt": {
+       "_nanoseconds": 7000000,
+       "_seconds": 1754699720
+      }
+     },
+     "saveLocation": {
+      "category": "predefined_field",
+      "length": 90,
+      "isSystem": false,
+      "typeLength": "Texto (90)",
+      "type": "Texto",
+      "createdAt": {
+       "_seconds": 1746108763,
+       "_nanoseconds": 908000000
+      },
+      "updatedAt": {
+       "_seconds": 1746108763,
+       "_nanoseconds": 908000000
+      },
+      "active": true,
+      "id": "lbwNwUXfU2xFyHTiTa5k",
+      "name": "Sucursal",
+      "securityConfig": {
+       "active": false
+      },
+      "description": "Este campo almacena la sucursal que elige el cliente. Ej. Orellana",
+      "required": false,
+      "keyword": "sucursal"
+     },
+     "latitude": {
+      "syncWithHubSpot": false,
+      "updatedAt": {
+       "_nanoseconds": 328000000,
+       "_seconds": 1754699693
+      },
+      "createdAt": {
+       "_seconds": 1754699693,
+       "_nanoseconds": 279000000
+      },
+      "type": "Texto",
+      "isSystem": false,
+      "length": 500,
+      "category": "predefined_field",
+      "keyword": "custom_latitud",
+      "required": false,
+      "description": "Guarda la latitud de la ubicación del usuario",
+      "name": "Latitud",
+      "securityConfig": {
+       "active": false
+      },
+      "id": "lbJtPOvUQIPRu4rNQxLA",
+      "active": true
+     },
+     "saveLocationType": "predefinedField",
+     "latitudeType": "predefinedField"
+    },
+    "finalTime": 15,
+    "establishments": [
+     {
+      "latitude": 51.501364,
+      "message": {
+       "content": "Dirección: Londres SW1A 1AA, Reino Unido\nTeléfono: 0303 123 7300\nHorario: -",
+       "values": []
+      },
+      "address": "Londres SW1A 1AA, Reino Unido",
+      "longitude": -0.14189,
+      "name": "Palacio de Buckingham"
+     },
+     {
+      "name": "Torre de Tokio",
+      "longitude": 139.7454329,
+      "address": "4-chōme-2-8 Shibakōen, Minato City, Tokyo 105-0011, Japón",
+      "message": {
+       "content": "Dirección: 4-chōme-2-8 Shibakōen, Minato City, Tokyo 105-0011, Japón\nTeléfono: 03-3433-5111\nHorario: Cerrado \n* lunes: 9:00 a.m. – 11:00 p.m. \n* martes: 9:00 a.m. – 11:00 p.m. \n* miércoles: 9:00 a.m. – 11:00 p.m. \n* jueves: 9:00 a.m. – 11:00 p.m. \n* viernes: 9:00 a.m. – 11:00 p.m. \n* sábado: 9:00 a.m. – 11:00 p.m. \n* domingo: 9:00 a.m. – 11:00 p.m. \n",
+       "values": []
+      },
+      "latitude": 35.6585805
+     },
+     {
+      "message": {
+       "content": "Dirección: HW23+94, Houston, TX 77058, EE. UU.\nTeléfono: -\nHorario: Abierto \n* lunes: 10:00 a.m. – 5:00 p.m. \n* martes: 10:00 a.m. – 5:00 p.m. \n* miércoles: 10:00 a.m. – 5:00 p.m. \n* jueves: 10:00 a.m. – 5:00 p.m. \n* viernes: 10:00 a.m. – 5:00 p.m. \n* sábado: 10:00 a.m. – 5:00 p.m. \n* domingo: 10:00 a.m. – 5:00 p.m. \n",
+       "values": []
+      },
+      "latitude": 29.5508773,
+      "longitude": -95.0971641,
+      "name": "NASA Space Center Houston Visitor Center",
+      "address": "HW23+94, Houston, TX 77058, EE. UU."
+     }
+    ],
+    "body": null,
+    "saveLocationChecked": true,
+    "isChecked": true,
+    "suggestBranchChecked": true,
+    "period": {
+     "time": 15,
+     "variable": null,
+     "label": "minutos"
+    }
+   },
+   "alternativeLabel": {
+    "text": "Ubicación más cercana (1)"
+   }
+  },
+  "type": "app.Location",
+  "size": {
+   "height": 72,
+   "width": 72
+  },
+  "id": "c2e4a909-0e0a-41c1-aecb-c3ca69eedff1",
+  "cellId": "TkO4UhZL27VAOl6h0KWk",
+  "version": "1"
+ },
+ "app.Jump": {
+  "cellId": "8Zz59v9GxiMgJBKzEIjb",
+  "z": 266,
+  "version": "1",
+  "type": "app.Jump",
+  "attrs": {
+   "alternativeLabel": {
+    "text": ""
+   },
+   "jump": {
+    "data": {
+     "isJumpEnd": false,
+     "advancedSettings": true,
+     "jumpRepetitions": "100",
+     "initComponentGroup": {
+      "id": "231921dc-bfe4-4efe-bd9d-dd3f7d7cb0a7",
+      "type": "app.Message",
+      "color": "#fff",
+      "label": "Mensaje #5"
+     }
+    }
+   },
+   "label": {
+    "text": "Inicio de Salto #26"
+   }
+  },
+  "id": "cf6837fb-99d8-4d47-9a31-5c9112a81dec",
+  "ports": {
+   "items": [
+    {
+     "id": "506c7594-5657-454f-a108-af2cb87b5d82",
+     "group": "in"
+    },
+    {
+     "id": "247f0e18-cf23-4565-b61d-af1265adb288",
+     "group": "out"
+    }
+   ]
+  },
+  "size": {
+   "height": 72,
+   "width": 72
+  },
+  "wasOpened": false
+ },
+ "app.JumpStart": {
+  "attrs": {
+   "body": {
+    "r": 24,
+    "refCx": "50%",
+    "refCy": "50%",
+    "fill": "rgb(97, 21, 60)",
+    "stroke": "transparent"
+   },
+   "label": {
+    "text": "Destino de Salto #4"
+   }
+  },
+  "z": 466,
+  "ports": {
+   "items": [
+    {
+     "group": "out",
+     "id": "352db835-e68d-475e-90ba-bc3d4066c18e"
+    }
+   ]
+  },
+  "wasOpened": false,
+  "version": "1",
+  "cellId": "gX7pcMXZ0cyODRi0pwaF",
+  "id": "e8e14442-80ff-408e-83bc-678fd9a7d7d0",
+  "type": "app.JumpStart",
+  "size": {
+   "height": 48,
+   "width": 48
+  }
+ },
+ "app.Asignation": {
+  "attrs": {
+   "data": {
+    "type": null,
+    "info": {
+     "platform": "whatsapp"
+    }
+   },
+   "isAgentChecked": {
+    "checked": false
+   },
+   "group": {
+    "data": {
+     "displayName": "Atencion",
+     "companyId": "LeXcTYyfYMJs7wS7tAOT",
+     "transferGroups": [
+      "all"
+     ],
+     "pauseCannedResponseId": null,
+     "updatedAt": {
+      "_nanoseconds": 17000000,
+      "_seconds": 1763559996
+     },
+     "default": false,
+     "channels": [],
+     "createdAt": {
+      "_nanoseconds": 17000000,
+      "_seconds": 1763559996
+     },
+     "reassignSameAgent": true,
+     "checked": false,
+     "transferNames": [],
+     "flokzuUrl": "",
+     "cronTimes": [],
+     "name": "atencion",
+     "id": "xlckLxbauAUqOIQyVkoK",
+     "active": true
+    }
+   },
+   "label": {
+    "text": "Asignación #15"
+   },
+   "agent": {
+    "data": null
+   },
+   "alternativeLabel": {
+    "text": ""
+   },
+   "description": {
+    "values": [],
+    "replacedText": "",
+    "text": "Atencion",
+    "textMessage": "Ingresar mensaje..."
+   },
+   "message": {
+    "hasMessage": false
+   }
+  },
+  "ports": {
+   "items": [
+    {
+     "group": "in",
+     "id": "0545f15d-d6bf-4087-a00a-2d9beed9e566"
+    }
+   ]
+  },
+  "wasOpened": false,
+  "z": 640,
+  "version": "1",
+  "cellId": "vUlUnQj6GWIWlBCrK0fc",
+  "id": "6e8f287a-25b9-45a5-959e-6c2f8d954c81",
+  "type": "app.Asignation",
+  "size": {
+   "height": 72,
+   "width": 72
+  }
+ },
+ "app.Wait": {
+  "id": "ce91df75-5bed-4e77-9e42-34efe7be969d",
+  "size": {
+   "width": 72,
+   "height": 72
+  },
+  "type": "app.Wait",
+  "version": "1",
+  "cellId": "zeUX0V1tvhZ4B34miy1Q",
+  "attrs": {
+   "label": {
+    "text": "Tiempo de espera #1"
+   },
+   "data": {
+    "period": {
+     "time": 2,
+     "variable": "minutos",
+     "label": "minutos"
+    },
+    "finalTime": "2 minutos"
+   },
+   "description": {
+    "text": "2 minutos"
+   },
+   "alternativeLabel": {
+    "text": ""
+   }
+  },
+  "ports": {
+   "items": [
+    {
+     "group": "in",
+     "id": "df3505db-48c1-4c8c-9060-5df5bdf34db3"
+    },
+    {
+     "id": "07816bbf-07d8-4ea2-9f20-584653a1d231",
+     "category": "wait_time",
+     "group": "out",
+     "attrs": {
+      "portRemoveButton": {
+       "refHeight": "260%",
+       "refWidth": "400%",
+       "refX": "-230%"
+      },
+      "period": {
+       "label": "minutos",
+       "time": 2
+      }
+     }
+    }
+   ]
+  },
+  "wasOpened": false,
+  "z": 647
+ },
+ "app.Note": {
+  "attrs": {
+   "noteText": {
+    "text": "Validar variables"
+   },
+   "label": {
+    "text": "Nota #5"
+   },
+   "alternativeLabel": {
+    "text": ""
+   }
+  },
+  "type": "app.Note",
+  "version": "1",
+  "z": 1673,
+  "cellId": "xdjMmFgNBd9MPrVeVDhy",
+  "size": {
+   "height": 160,
+   "width": 200
+  },
+  "wasOpened": false,
+  "id": "683859bc-b9d0-4069-bd67-8a74adf9bfd1"
+ },
+ "app.Init": {
+  "attrs": {
+   "selectedShape": {
+    "appId": "964805283374368",
+    "selectedShape": [
+     null
+    ]
+   },
+   "label": {
+    "text": "Inicio #1"
+   },
+   "alternativeLabel": {
+    "text": ""
+   }
+  },
+  "z": 1,
+  "type": "app.Init",
+  "wasOpened": true,
+  "size": {
+   "width": 72,
+   "height": 72
+  },
+  "version": "1",
+  "id": "1bf9d1ef-578b-4c00-b24b-b55240f32a62",
+  "cellId": "9WHZLWOA3aC1jEtI2Y0p",
+  "ports": {
+   "items": [
+    {
+     "group": "out",
+     "id": "73091b15-af76-41b9-a099-0d44ea2e3d60",
+     "args": {
+      "y": 60
+     }
+    }
+   ]
+  }
+ },
+ "app.Webhook": {
+  "ports": {
+   "items": [
+    {
+     "id": "ecc2afdd-09ca-42de-93c9-04ea38b6afdd",
+     "group": "in"
+    },
+    {
+     "id": "69bf0992-a2d3-45f3-ab84-206eb84b7558",
+     "attrs": {
+      "portBody": {
+       "strokeWidth": 1,
+       "stroke": "rgba(209, 215, 245, 0.6)"
+      }
+     },
+     "args": {
+      "x": 210,
+      "y": 117.5
+     },
+     "group": "out"
+    }
+   ]
+  },
+  "cellId": "6C2I32lB7FpwD8tPpVLj",
+  "id": "8d284ab2-df01-4d3d-a9cc-175c395429fe",
+  "version": "1",
+  "size": {
+   "height": 120,
+   "width": 430
+  },
+  "wasOpened": true,
+  "type": "app.Webhook",
+  "z": 107,
+  "attrs": {
+   "data": {
+    "webhookURL": "https://us-central1-atomchat-io.cloudfunctions.net/webhook/7d6-a36-471-8a5-a5d",
+    "title": "AI v1.13.- Encuesta de satisfacción general V4",
+    "webhookFields": [
+     {
+      "isFlowField": false,
+      "key": "phone",
+      "optionalField": {
+       "required": false,
+       "conectedHubspot": false,
+       "id": "J2MdSRjBUdE8OP36Am3W_sys",
+       "keyword": "phone",
+       "type": "Texto",
+       "name": "Teléfono",
+       "active": true,
+       "keywordPath": "phone",
+       "sameAs": null,
+       "reservedNames": [
+        "phone",
+        "teléfono",
+        "telefono",
+        "telefone",
+        "mobile",
+        "cellphone",
+        "móvil",
+        "movil",
+        "phone number",
+        "celular",
+        "portable",
+        "cell",
+        "téléphone"
+       ],
+       "description": "Número de teléfono del cliente. Este campo permite contactar al cliente por vía telefónica.",
+       "requiredResources": [
+        "client"
+       ],
+       "length": 255,
+       "readOnly": false,
+       "position": 3,
+       "isSystem": true,
+       "isProcessed": true,
+       "category": "variable"
+      },
+      "id": "3782e7b6-aa01-4598-97d6-ea008595ee59"
+     },
+     {
+      "optionalField": {
+       "updatedAt": {
+        "_seconds": 1761325468,
+        "_nanoseconds": 906000000
+       },
+       "keyword": "custom_case_id",
+       "type": "Texto",
+       "active": true,
+       "name": "case_id",
+       "securityConfig": {
+        "active": false
+       },
+       "createdAt": {
+        "_nanoseconds": 906000000,
+        "_seconds": 1761325468
+       },
+       "required": false,
+       "id": "5q5YXlJo5mGkoFksIobh",
+       "syncWithHubSpot": false,
+       "isSystem": false,
+       "category": "predefined_field",
+       "description": "Id del caso en Orbi Satisfacción",
+       "length": 10
+      },
+      "isFlowField": false,
+      "key": "custom_case_id",
+      "id": "ffeff7c0-724d-4739-be95-ef50b36f84a5"
+     },
+     {
+      "id": "3f3faaa8-e6e6-43d2-82e0-7ca5cc633f73",
+      "optionalField": {
+       "length": 20,
+       "description": "tipo de negocio de la factura asociada a la encuesta a realizar: Comercial, Servicio o Repuestos",
+       "category": "predefined_field",
+       "isSystem": false,
+       "syncWithHubSpot": false,
+       "id": "Gzd8k1lvnPRsweQOCg8V",
+       "required": false,
+       "securityConfig": {
+        "active": false
+       },
+       "createdAt": {
+        "_seconds": 1775672115,
+        "_nanoseconds": 504000000
+       },
+       "type": "Texto",
+       "name": "orbi_satisfaccion_tipo_negocio",
+       "active": true,
+       "updatedAt": {
+        "_seconds": 1775672115,
+        "_nanoseconds": 504000000
+       },
+       "keyword": "custom_orbi_satisfaccion_tipo_negocio"
+      },
+      "key": "custom_orbi_satisfaccion_tipo_negocio",
+      "isFlowField": false
+     }
+    ]
+   },
+   "label": {
+    "text": "Webhook #1"
+   },
+   "alternativeLabel": {
+    "text": ""
+   }
+  }
+ },
+ "app.MessageTemplate": {
+  "linkRemoved": false,
+  "type": "app.MessageTemplate",
+  "z": 147,
+  "attrs": {
+   "currentStep": {
+    "current": "type",
+    "previous": "type"
+   },
+   "label": {
+    "text": "Plantilla #6"
+   },
+   "alternativeLabel": {
+    "text": "Plantilla #6"
+   },
+   "description": {
+    "text": "¡Hola first_name! 👋 Soy Mateo, del equipo de Experiencia \nal Cliente de Marca.\n\nVimos que hace poco compraste tu vehículo con nosotros y nos encantaría saber cómo te fue.\n\n*¿Nos regalas 2 minutos para contarnos?* \nQueremos asegurarnos de que todo salió bien en tu experiencia ✨"
+   },
+   "creationData": null,
+   "currentTemplate": {
+    "options": {
+     "isRequestContact": false,
+     "id": "EWpaDcDn144EiB2OxmlW",
+     "approvedAt": {
+      "seconds": 1783344029,
+      "nanoseconds": 227000000
+     },
+     "groupIds": [
+      "ALL"
+     ],
+     "active": true,
+     "status": "APPROVED",
+     "createdAt": {
+      "nanoseconds": 699000000,
+      "seconds": 1783343771
+     },
+     "whatsappId": "1527778302154616",
+     "groupNames": [
+      "ALL"
+     ],
+     "updatedAt": {
+      "seconds": 1783344029,
+      "nanoseconds": 366000000
+     },
+     "proposedCategory": "UTILITY",
+     "template": {
+      "header": null,
+      "category": "UTILITY",
+      "platform": "whatsapp",
+      "bodyParams": [
+       "first_name",
+       "Marca"
+      ],
+      "namespace": "",
+      "appId": "964805283374368",
+      "buttons": [
+       {
+        "url": null,
+        "ttl_days": null,
+        "navigate_screen": null,
+        "type": "quick_reply",
+        "flow_action": null,
+        "text": "Responder Encuesta",
+        "flow_id": null,
+        "value": null,
+        "phoneNumber": null
+       }
+      ],
+      "element_name": "casatoro_nps_",
+      "language": {
+       "policy": "deterministic",
+       "code": "es"
+      }
+     },
+     "message": "¡Hola {{1}}! 👋 Soy Mateo, del equipo de Experiencia \nal Cliente de {{2}}.\n\nVimos que hace poco compraste tu vehículo con nosotros y nos encantaría saber cómo te fue.\n\n*¿Nos regalas 2 minutos para contarnos?* \nQueremos asegurarnos de que todo salió bien en tu experiencia ✨",
+     "description": "CasaToro NPS ",
+     "categoryId": "gKN9mdOBaZn6MUZgiQAh",
+     "category": "Sin categoría",
+     "companyId": "DlYmWfuDf61v9TS6CVIN",
+     "isShared": false,
+     "rejectedReason": "NONE"
+    }
+   },
+   "data": {
+    "variableData": {
+     "restrictMode": false
+    },
+    "isNew": false
+   }
+  },
+  "size": {
+   "width": 400,
+   "height": 262
+  },
+  "wasOpened": true,
+  "version": "1",
+  "templateChanged": false,
+  "ports": {
+   "items": [
+    {
+     "id": "ab95d06b-06fd-4909-89a3-ee77bee32ff1",
+     "group": "in"
+    },
+    {
+     "id": "6009878e-95c5-4184-8167-d6ad2d8ad011",
+     "attrs": {
+      "portBody": {
+       "stroke": "rgba(209, 215, 245, 0.6)",
+       "strokeWidth": 1
+      }
+     },
+     "args": {
+      "y": 285,
+      "x": 190
+     },
+     "group": "out"
+    },
+    {
+     "attrs": {
+      "portLabel": {
+       "text": "Responder Encuesta",
+       "textAnchor": "middle",
+       "x": -4
+      }
+     },
+     "group": "neutral",
+     "id": "dce7c4dc-623c-49c1-aa42-105c0be017ad",
+     "size": {
+      "height": 28,
+      "width": 342.5
+     }
+    }
+   ]
+  },
+  "cellId": "5gH3f7ia4IpBRK1EWaYh",
+  "id": "225dbda3-0b2d-4285-9b41-0aed7e07b7c8"
+ },
+ "app.DynamicList": {
+  "wasOpened": true,
+  "size": {
+   "height": 72,
+   "width": 72
+  },
+  "attrs": {
+   "alternativeLabel": {
+    "text": ""
+   },
+   "data": {
+    "triggerFields": {
+     "list": null,
+     "timeForShipping": {
+      "finalTime": null,
+      "time": null,
+      "period": null
+     },
+     "type": "dynamic-list",
+     "isTimeChecked": false
+    }
+   },
+   "label": {
+    "text": "Listas dinámicas #1"
+   }
+  },
+  "z": 175,
+  "type": "app.DynamicList",
+  "cellId": "apyM5F2fnTvBOJTjPBQr",
+  "id": "a5709531-f1ad-47a1-a3f0-05fad2510d8c",
+  "ports": {
+   "items": [
+    {
+     "id": "706514a0-bf68-4563-b11e-1e885621b878",
+     "group": "in"
+    },
+    {
+     "category": "other",
+     "id": "6a027bce-6955-4ad5-8180-fd2ff8c6a182",
+     "group": "default"
+    }
+   ]
+  }
+ },
+ "app.Trigger": {
+  "size": {
+   "height": 120,
+   "width": 400
+  },
+  "wasOpened": true,
+  "attrs": {
+   "data": {
+    "triggerFields": {
+     "typificationId": null,
+     "shippingCancellation": false,
+     "type": "typification",
+     "typification": {
+      "group": null,
+      "description": null
+     },
+     "timeForShipping": {
+      "finalTime": null,
+      "time": null,
+      "period": null
+     },
+     "description": null
+    },
+    "webhookFields": [],
+    "webhookURL": "asd",
+    "title": "AI v1.13.- Encuesta de satisfacción general V4"
+   },
+   "label": {
+    "text": "Disparador #1"
+   },
+   "alternativeLabel": {
+    "text": ""
+   }
+  },
+  "z": 176,
+  "type": "app.Trigger",
+  "ports": {
+   "items": [
+    {
+     "id": "3fc8a380-9115-47db-b6ec-b20b9a5895dc",
+     "group": "in"
+    },
+    {
+     "group": "out",
+     "id": "7ff544cc-c9e9-4b93-9ca5-6af0f29a8582",
+     "args": {
+      "y": 117.5,
+      "x": 210
+     }
+    }
+   ]
+  },
+  "id": "88e5301c-42f9-400f-b07f-45a2f58a4b14",
+  "cellId": "CL4lNxaeWqWGr6MEuxUH"
+ }
+}

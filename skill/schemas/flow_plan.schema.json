@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ATOM FlowBuilder Skill v4 flow_plan",
+  "type": "object",
+  "required": ["name", "nodes", "edges"],
+  "properties": {
+    "name": { "type": "string" },
+    "platform": { "type": "string", "default": "whatsapp" },
+    "env": {
+      "type": "object",
+      "description": "Perfiles de entorno opcionales. Los strings del plan pueden referenciar {{env.clave}}; el assembler resuelve contra el perfil 'active'. Migrar de entorno = cambiar 'active'.",
+      "required": ["active", "profiles"],
+      "properties": {
+        "active": { "type": "string" },
+        "profiles": {
+          "type": "object",
+          "additionalProperties": { "type": "object" }
+        }
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "params"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-zA-Z0-9_-]+$" },
+          "section": { "type": "string", "description": "Solo en planes de análisis: 'Flujo principal' o el label del JumpStart al que pertenece." },
+          "type": {
+            "type": "string",
+            "enum": [
+              "bot",
+              "message_text",
+              "message_buttons",
+              "message_dynamic_buttons",
+              "message_carousel",
+              "save_field",
+              "formatter_text",
+              "formatter_image",
+              "http_v2",
+              "evaluate_message_body",
+              "evaluate_buttons",
+              "evaluate_multimedia",
+              "evaluate_permissions",
+              "conditional",
+              "typification",
+              "flowchart_end",
+              "smarton_generic",
+              "smarton_save_fields",
+              "stage",
+              "calls",
+              "call_permission",
+              "tag",
+              "client_recognition",
+              "hubspot_create_contact",
+              "hubspot_client_recognition",
+              "location",
+              "jump",
+              "jump_start",
+              "assignation",
+              "wait",
+              "note",
+              "init",
+              "webhook",
+              "message_template",
+              "dynamic_list",
+              "trigger"
+            ]
+          },
+          "params": { "type": "object" }
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["from", "to"],
+        "properties": {
+          "from": { "type": "string" },
+          "to": { "type": "string" },
+          "port": {
+            "type": "string",
+            "enum": ["out", "default", "neutral", "success", "failure", "other", "no_answer", "message_body", "button", "multimedia"]
+          },
+          "port_index": { "type": "integer", "minimum": 0 }
+        }
+      }
+    }
+  }
+}
